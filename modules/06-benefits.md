@@ -1,5 +1,11 @@
 # Module 06 — Benefits
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-06%20Benefits-blue)
+![Level](https://img.shields.io/badge/Level-Intermediate-yellow)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > A benefit is the number that says the change was for the better. Baseline, target, and actual belong on the item before anyone calls the work verified.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Enter baseline, target, and actual on the right dates
 - Verify a benefit, and know what that badge means
 - Keep the item in progress until the actual exists
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -207,6 +214,7 @@ The chart compares target and actual. Targets without actuals are plans. Realisa
 - [Module 03 — Improvement items](03-improvement-items.md) owns the status that should follow a verified benefit.
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) tracks the same numbers over time.
 - [Module 14 — Capstone](14-capstone.md) closes the loop only after this check.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -216,3 +224,7 @@ The chart compares target and actual. Targets without actuals are plans. Realisa
 **Next:** [Module 07 — KPIs and stats](07-kpis-and-stats.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

@@ -1,5 +1,11 @@
 # Module 07 — KPIs and stats
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-07%20KPIs%20and%20stats-blue)
+![Level](https://img.shields.io/badge/Level-Intermediate-yellow)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > A benefit records one improvement. A KPI records the measure every week, whether or not an item is open. Dashboard and Stats tell you whether the system is keeping up.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Add an entry without editing the target
 - Choose a leading measure and a lagging measure for Pack Cell B
 - Read Dashboard and Stats as two different questions
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -236,6 +243,7 @@ Dashboard.
 - [Module 06 — Benefits](06-benefits.md) is the one-time check on an item.
 - [Module 08 — 5S audits](08-five-s-audits.md) feeds the 5S score trend.
 - [Module 02 — Navigating the app](02-navigating-the-app.md) places both pages in Overview.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -245,3 +253,7 @@ Dashboard.
 **Next:** [Module 08 — 5S audits](08-five-s-audits.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

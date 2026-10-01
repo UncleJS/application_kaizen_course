@@ -1,5 +1,11 @@
 # Module 14 — Capstone
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-14%20Capstone-blue)
+![Level](https://img.shields.io/badge/Level-Expert-red)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > One pass through Pack Cell B, from the Friday queue to a verified benefit and a closed item. Use the earlier modules as the checklist. This module is the order of work.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Keep one title stem so every record can be found
 - Say which status each record should hold at the end
 - Name what you will still review a month later
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -217,6 +224,7 @@ Every earlier module is in this pass. If a step felt thin, return to:
 - [Module 09 — Root cause](09-root-cause.md)
 - [Module 12 — Kaizen events](12-kaizen-events.md)
 - [Module 13 — Governance and sustain](13-governance-and-sustain.md)
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -224,3 +232,7 @@ Every earlier module is in this pass. If a step felt thin, return to:
 **Previous:** [Module 13 — Governance and sustain](13-governance-and-sustain.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

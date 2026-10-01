@@ -1,5 +1,11 @@
 # Module 04 — Actions
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-04%20Actions-blue)
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > An item says what is wrong. An action says who will do one piece of the fix, and by when. Overdue actions are the Do step made visible.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Move an action through Not Started, In Progress, Blocked, Complete, and Cancelled
 - Use the dashboard to find overdue work
 - Split one Pack Cell B item into actions the right people can finish
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -197,6 +204,7 @@ Overdue is a past due date on unfinished work. With no date, the action never ap
 - [Module 03 — Improvement items](03-improvement-items.md) is the parent record.
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) includes action health on the Stats page.
 - [Module 10 — A3 reports](10-a3-reports.md) writes the same promises as an implementation plan.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -206,3 +214,7 @@ Overdue is a past due date on unfinished work. With no date, the action never ap
 **Next:** [Module 05 — Waste](05-waste.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

@@ -1,5 +1,11 @@
 # Module 12 — Kaizen events
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-12%20Kaizen%20events-blue)
+![Level](https://img.shields.io/badge/Level-Expert-red)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > A kaizen event is a few days with a scope, a team, and a list of items that will be finished before the team goes back to the normal roster.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Create the event with dates, an area, a team, and an owner
 - Link the items the event will finish
 - Close the event only when those items have been checked
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -201,6 +208,7 @@ When the burst will not run. A burst that ran and has not yet posted results sta
 - [Module 03 — Improvement items](03-improvement-items.md) are what you link.
 - [Module 10 — A3 reports](10-a3-reports.md) is the story of the event.
 - [Module 13 — Governance and sustain](13-governance-and-sustain.md) is how the result survives the end date.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -210,3 +218,7 @@ When the burst will not run. A burst that ran and has not yet posted results sta
 **Next:** [Module 13 — Governance and sustain](13-governance-and-sustain.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

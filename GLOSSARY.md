@@ -1,5 +1,11 @@
 # Glossary
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Glossary](https://img.shields.io/badge/Glossary-Course%20terms-blue)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Format](https://img.shields.io/badge/Format-Markdown-informational)
+
 Short definitions for the words used in this course. Follow the module link when you want the working steps.
 
 ---
@@ -226,3 +232,7 @@ Short definitions for the words used in this course. Follow the module link when
 ---
 
 [Course index](README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).

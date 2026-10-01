@@ -1,5 +1,11 @@
 # Module 08 — 5S audits
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-08%205S%20audits-blue)
+![Level](https://img.shields.io/badge/Level-Intermediate-yellow)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > 5S makes the normal state obvious. The app holds that standard as a template, and holds each visit as a scored run. A weak score becomes an item.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Build a template with a pillar, a question, guidance, and a max score
 - Run an audit, score it, and attach a photo
 - Open an item when a score shows the standard has slipped
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -220,6 +227,7 @@ No. You create the item and describe the failed question, the date, and what the
 - [Module 03 — Improvement items](03-improvement-items.md) is where the low score goes.
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) shows the 5S trend.
 - [Module 13 — Governance and sustain](13-governance-and-sustain.md) treats the checklist as standard work.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -229,3 +237,7 @@ No. You create the item and describe the failed question, the date, and what the
 **Next:** [Module 09 — Root cause](09-root-cause.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

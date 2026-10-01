@@ -1,5 +1,11 @@
 # Module 02 — Navigating the app
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-02%20Navigating%20the%20app-blue)
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > The sidebar is a map of the improvement system. This module shows where you sign in, what your role allows, and which group holds which work.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Read the five roles and what each may do
 - Find Dashboard, Stats, and the work, analysis, event, and performance groups
 - Open the TPS Guide, the glossary, and your profile
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -241,6 +248,7 @@ Dashboard is the daily board. Stats is the trend board.
 - [Module 01 — Kaizen and the app](01-kaizen-and-the-app.md) is why these pages exist.
 - [Module 13 — Governance and sustain](13-governance-and-sustain.md) is the admin setup.
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) reads Dashboard and Stats as measures.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -250,3 +258,7 @@ Dashboard is the daily board. Stats is the trend board.
 **Next:** [Module 03 — Improvement items](03-improvement-items.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

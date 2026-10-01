@@ -1,5 +1,11 @@
 # Module 05 — Waste
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-05%20Waste-blue)
+![Level](https://img.shields.io/badge/Level-Intermediate-yellow)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > Waste is anything the customer does not need you to do. The app asks you to name which kind you saw, and whether the driver is unevenness or overburden.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Name the eight muda types in the app
 - Log a waste observation and link it to an item
 - Choose the type that matches the cause, not only the pile you can see
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -202,6 +209,7 @@ It is on Stats. It shows which waste types dominate, so the cell can see a patte
 - [Module 03 — Improvement items](03-improvement-items.md) is the record you link.
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) holds the heatmap.
 - [Module 11 — Value stream](11-value-stream.md) turns waiting into a lead time on a map.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -211,3 +219,7 @@ It is on Stats. It shows which waste types dominate, so the cell can see a patte
 **Next:** [Module 06 — Benefits](06-benefits.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

@@ -1,5 +1,11 @@
 # Module 01 — Kaizen and the app
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-01%20Kaizen%20and%20the%20app-blue)
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > Change for the better is a way of working. The app is where that work stays visible: an owner, a status, and a result you can check.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Walk a problem through Plan, Do, Check, and Act
 - Tell daily kaizen, a kaizen event, and kaikaku apart
 - Point each part of that loop at a place in the app
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -205,6 +212,7 @@ Closing without a measured result records activity. The benefit is how you know 
 - [Module 03 — Improvement items](03-improvement-items.md) puts Plan on a record.
 - [Module 04 — Actions](04-actions.md) is the Do step.
 - [Module 06 — Benefits](06-benefits.md) and [Module 07 — KPIs and stats](07-kpis-and-stats.md) are the Check step.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -212,3 +220,7 @@ Closing without a measured result records activity. The benefit is how you know 
 **Next:** [Module 02 — Navigating the app](02-navigating-the-app.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

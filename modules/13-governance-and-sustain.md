@@ -1,5 +1,11 @@
 # Module 13 — Governance and sustain
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-13%20Governance%20and%20sustain-blue)
+![Level](https://img.shields.io/badge/Level-Expert-red)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > The new way survives when it is the standard, the board still shows the number, and the workspace is set up so the right people can be assigned. This module is that admin work, and the habit that follows an event.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Create an area, a team, and a user
 - Add a lookup when the built-in lists are missing a word the cell needs
 - Archive on purpose, and read history when someone asks what changed
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -214,6 +221,7 @@ The update is refused. The record stays so the history remains.
 - [Module 02 — Navigating the app](02-navigating-the-app.md) names the roles this module assigns.
 - [Module 08 — 5S audits](08-five-s-audits.md) is the weekly check of the standard.
 - [Module 14 — Capstone](14-capstone.md) uses this module as the last step of the case.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -223,3 +231,7 @@ The update is refused. The record stays so the history remains.
 **Next:** [Module 14 — Capstone](14-capstone.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

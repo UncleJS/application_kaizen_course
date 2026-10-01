@@ -1,5 +1,11 @@
 # Module 03 — Improvement items
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-03%20Improvement%20items-blue)
+![Level](https://img.shields.io/badge/Level-Beginner-green)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > An item is one improvement, with a type, an owner, and a status the app will actually allow. Pack Cell B's late shipments start here.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Create an item with the required fields
 - Move a status only along the allowed path
 - Read the reference number and the history
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -245,6 +252,7 @@ Managers and above can archive. Archive is wrong when the problem was solved. Th
 - [Module 04 — Actions](04-actions.md) hangs tasks on the item.
 - [Module 05 — Waste](05-waste.md) links an observation to the item.
 - [Module 06 — Benefits](06-benefits.md) is what you need before Verified is honest.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -254,3 +262,7 @@ Managers and above can archive. Archive is wrong when the problem was solved. Th
 **Next:** [Module 04 — Actions](04-actions.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

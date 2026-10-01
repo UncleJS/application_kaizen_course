@@ -1,5 +1,11 @@
 # Module 11 — Value stream
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-11%20Value%20stream-blue)
+![Level](https://img.shields.io/badge/Level-Advanced-orange)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > A value-stream map shows the path of the parcel, including the waiting. The app's canvas is where Pack Cell B's shared printer becomes a number instead of a complaint.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Create a current-state map and a future-state map
 - Place nodes, connect them, and enter cycle time, lead time, inventory, and operators
 - Mark the delay with a kaizen burst and turn that burst into an item
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -212,6 +219,7 @@ Select the link and press Delete or Backspace.
 - [Module 05 — Waste](05-waste.md) names the waiting the map measures.
 - [Module 03 — Improvement items](03-improvement-items.md) receives the burst.
 - [Module 12 — Kaizen events](12-kaizen-events.md) is how a future-state change gets dates and a team.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -221,3 +229,7 @@ Select the link and press Delete or Backspace.
 **Next:** [Module 12 — Kaizen events](12-kaizen-events.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

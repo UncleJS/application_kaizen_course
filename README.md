@@ -1,5 +1,12 @@
 # Kaizen: From First Login to a Working Improvement System
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Modules](https://img.shields.io/badge/Modules-14-blue)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Expert-green)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Format](https://img.shields.io/badge/Format-Markdown-informational)
+
 > Learn the ideas behind continuous improvement, then use them in the Kaizen app. Each module names the sidebar page, the fields, and the status you should set.
 
 ---
@@ -17,6 +24,7 @@
   - [Expert](#expert)
 - [Glossary](#glossary)
 - [How the pages are organised](#how-the-pages-are-organised)
+- [License](#license)
 
 ---
 
@@ -152,3 +160,17 @@ Short definitions, each pointing at the module that teaches the term, are in [GL
 Every page has a table of contents at the top. At the end of each section there is a link back to that index. Module pages also link to the previous module, the next module, and this course home.
 
 [↑ Back to index](#table-of-contents)
+
+---
+
+## License
+
+This course is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. You may share and adapt it for non-commercial purposes if you give credit and license adaptations under the same terms. The full text is in [LICENSE.md](LICENSE.md).
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[↑ Back to index](#table-of-contents)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).

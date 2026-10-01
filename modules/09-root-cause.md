@@ -1,5 +1,11 @@
 # Module 09 — Root cause
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-09%20Root%20cause-blue)
+![Level](https://img.shields.io/badge/Level-Advanced-orange)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > A root-cause record forces a problem statement, then a chain of whys or a fishbone, before the cell spends Friday on the wrong fix.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Add up to five whys, each with a because
 - Add fishbone factors and mark a root cause
 - Move the record from Draft toward Closed without skipping the thinking
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -220,6 +227,7 @@ This factor is the one the actions will attack. Other factors can stay on the fi
 - [Module 05 — Waste](05-waste.md) supplies the sightings the whys should match.
 - [Module 10 — A3 reports](10-a3-reports.md) copies the accepted cause into Root Cause Summary.
 - [Module 04 — Actions](04-actions.md) is where the chosen cause becomes tasks.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -229,3 +237,7 @@ This factor is the one the actions will attack. Other factors can stay on the fi
 **Next:** [Module 10 — A3 reports](10-a3-reports.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

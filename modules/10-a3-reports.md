@@ -1,5 +1,11 @@
 # Module 10 — A3 reports
 
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
+![Module](https://img.shields.io/badge/Module-10%20A3%20reports-blue)
+![Level](https://img.shields.io/badge/Level-Advanced-orange)
+![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 > An A3 is the thinking, kept to one story: what is true now, what cause you accept, what you will do, and what the numbers did.
 
 ---
@@ -12,6 +18,7 @@ By the end of this module you will be able to:
 - Link the report to the Pack Cell B item
 - Add results and follow-up after the check
 - Print the report, and use it as a coaching conversation
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -200,6 +207,7 @@ So the cause, the actions, the benefit, and the story stay on one problem and ca
 - [Module 09 — Root cause](09-root-cause.md) is the source of Root Cause Summary.
 - [Module 04 — Actions](04-actions.md) is the source of the implementation plan.
 - [Module 06 — Benefits](06-benefits.md) is the source of Results.
+
 [↑ Back to index](#table-of-contents)
 
 ---
@@ -209,3 +217,7 @@ So the cause, the actions, the benefit, and the story stay on one problem and ca
 **Next:** [Module 11 — Value stream](11-value-stream.md)
 
 [Course index](../README.md)
+
+---
+
+&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).
