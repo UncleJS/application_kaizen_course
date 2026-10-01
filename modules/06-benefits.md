@@ -57,7 +57,7 @@ Create a benefit from **Benefits**, or from the item once you know its reference
 |---|---|---|
 | Item | Yes | The parent, for example Pack Cell B late shipments |
 | Benefit type | Yes | The kind of result |
-| Assigned to | Yes | The person who will check the number. The record treats this person as the verifier |
+| Assigned to | Yes | The person who should check the number. **Verified by** is whoever later presses **Verify** |
 | Unit | No | The scale, such as `% on time` or `repacks / 100` |
 | Measurement date | No | When this baseline, target, or actual was taken |
 | Baseline | No | The number before the change |
@@ -108,7 +108,7 @@ A benefit with a target and no actual is a promise. **Benefit Realisation** on S
 
 Open the benefit. The badge reads **Open** until someone verifies it, then **Verified**. The page shows **Verified by** and **Verified at**.
 
-A contributor or above who can edit the benefit sees **Verify** while it is still open. Verify records you as the verifier. Press it when:
+A contributor or above who can edit the benefit sees **Verify** while it is still open. Pressing it records you as **Verified by**, whether or not you are the person in **Assigned to**. Press it when:
 
 - Actual is filled in
 - The unit matches how the cell counted

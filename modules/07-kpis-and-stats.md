@@ -134,7 +134,7 @@ Safety, quality, delivery, cost, and people (often called SQDCP) are a useful ch
 | Overdue Actions | The same late promises, with due dates |
 | Items by Status | How the backlog sits across Draft, In Progress, Closed, and the rest |
 | Team Workload | Open items per person. The title says team. The rows are people |
-| Upcoming Due | Items due in the next 14 days |
+| Upcoming Due | Items due today or within the following 14 days |
 | Recent Activity | The latest saves in the workspace |
 
 A red due date is the improvement system's signal to stop and look, in the same spirit as jidoka: the abnormal state should be obvious.

@@ -16,6 +16,7 @@
 - [About this course](#about-this-course)
 - [Who this is for](#who-this-is-for)
 - [How to study](#how-to-study)
+- [Before you sign in](#before-you-sign-in)
 - [The case you will follow](#the-case-you-will-follow)
 - [Course structure](#course-structure)
   - [Beginner](#beginner)
@@ -70,7 +71,19 @@ A viewer can read every record. Creating and updating records needs a contributo
 2. Do both exercises on the Northline case. Write the answers in the same words you would type into the form.
 3. Take the quiz before you open the answers.
 4. Use the glossary when a word is new.
-5. On a second pass, use the modules as a desk reference. The index at the top of each page jumps to a section. The link at the end of each section returns you to that index.
+5. On a second pass, use the modules as a desk reference. The index on each page jumps to a section. The link at the end of each section returns you to that index.
+
+[↑ Back to index](#table-of-contents)
+
+---
+
+## Before you sign in
+
+This course is not the app. Open the address the person who runs the app gave you. The app's repository is [UncleJS/application_kaizen](https://github.com/UncleJS/application_kaizen).
+
+A fresh install does not contain Northline, Pack Cell B, Maya, Luis, or Priya. A super admin creates the workspace. An admin inside that workspace then creates the records in [Module 02](modules/02-navigating-the-app.md): area **Pack Cell B**, team **Packing**, Maya Chen as Contributor, and Luis Ortega as Manager.
+
+Use the workspace you were given. The case still uses the Pack Cell B titles when that workspace is not named Northline.
 
 [↑ Back to index](#table-of-contents)
 
@@ -160,7 +173,7 @@ Short definitions, each pointing at the module that teaches the term, are in [GL
 
 ## How the pages are organised
 
-Every page has a table of contents at the top. At the end of each section there is a link back to that index. Module pages also link to the previous module, the next module, and this course home.
+This page has its table of contents at the top. On a module page the table of contents comes after the learning outcomes. At the end of each section there is a link back to that index. Module pages also link to the previous module, the next module, and this course home.
 
 [↑ Back to index](#table-of-contents)
 

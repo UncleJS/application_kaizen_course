@@ -26,6 +26,7 @@ By the end of this module you will be able to:
 ## Table of Contents
 
 - [Learning outcomes](#learning-outcomes)
+- [Before you sign in](#before-you-sign-in)
 - [1. Sign in to a workspace](#1-sign-in-to-a-workspace)
 - [2. Roles](#2-roles)
 - [3. The sidebar](#3-the-sidebar)
@@ -45,13 +46,25 @@ By the end of this module you will be able to:
 
 ---
 
+## Before you sign in
+
+This course is not the app. Open the address the person who runs the app gave you. The app's repository is [UncleJS/application_kaizen](https://github.com/UncleJS/application_kaizen).
+
+A fresh install does not contain Northline, Pack Cell B, Maya, Luis, or Priya. A super admin creates the workspace. An admin inside that workspace then creates the records in the setup box later in this module: area **Pack Cell B**, team **Packing**, Maya Chen as Contributor, and Luis Ortega as Manager. Each person changes the temporary password on **Profile**.
+
+Use the workspace you were given. The case still uses the Pack Cell B titles when that workspace is not named Northline.
+
+[↑ Back to index](#table-of-contents)
+
+---
+
 ## 1. Sign in to a workspace
 
 Open the sign-in page. The form is labelled **Sign in** and asks for three things:
 
 | Field | What you enter |
 |---|---|
-| Workspace | The tenant, for this course the Northline workspace |
+| Workspace | The workspace you were given. In this case it is called Northline |
 | Email | Your user |
 | Password | At least 8 characters |
 
@@ -87,7 +100,7 @@ A viewer who tries to create an item is refused. That is the app protecting the 
 
 ## 3. The sidebar
 
-The brand mark is 改善 and the word Kaizen. Collapse the sidebar with the panel control if you want icons only. **Collapse all** closes every group. The lists under these pages have a search box. Type part of a title, such as Pack Cell B, to narrow the rows.
+The brand mark is 改善 and the word Kaizen. Collapse the sidebar with the panel control if you want icons only. **Collapse all** closes every group. Search is on Items, Actions, Benefits, Waste, Root Cause, A3 Reports, Kaizen Events, 5S Audits, and KPIs. Type part of a title, such as Pack Cell B, to narrow those rows. Value Stream, Dashboard, Stats, and the admin pages are browsed without a search box.
 
 ### Overview
 
@@ -98,7 +111,7 @@ The brand mark is 改善 and the word Kaizen. Collapse the sidebar with the pane
 
 **Active kaizen events** counts every event that has not been archived. Planned, In Progress, Complete, and Cancelled all stay in that count until someone archives the event. Open the event to read its status.
 
-Below the four cards, Dashboard also shows **My Items**, **Overdue Actions**, **Items by Status**, **Team Workload** (open items per person), **Upcoming Due** (the next 14 days), and **Recent Activity**. Module 07 reads the board in detail.
+Below the four cards, Dashboard also shows **My Items**, **Overdue Actions**, **Items by Status**, **Team Workload** (open items per person), **Upcoming Due** (due today or within the following 14 days), and **Recent Activity**. Module 07 reads the board in detail.
 
 Dashboard is today's board. Stats is the check across the workspace.
 

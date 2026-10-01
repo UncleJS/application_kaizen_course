@@ -158,7 +158,7 @@ When both Impact and Likelihood are set, the form shows **Risk score**. The scor
 
 ## 6. Reference, history, and archive
 
-On save, the app assigns a reference unique inside the workspace, shaped like `KZ-2026-0001`. Later screens that link an item show that reference next to the title. Quote it when you talk about the work outside the app.
+On save, the app assigns a reference unique inside the workspace, shaped like `KZ-2026-0001`. The next number counts every item created in that workspace that year, including archived ones. Later screens that link an item show that reference next to the title. Quote it when you talk about the work outside the app.
 
 The item page includes a **History** card. Each save can appear there as an insert, an update, a status change, or an assignment. Use it when someone asks when the item moved to In Progress.
 
@@ -223,7 +223,7 @@ The item is **In Progress**. Which of these saves will the app accept?
 <details>
 <summary>Answer</summary>
 
-It is the seventh item reference issued in that workspace in 2026. It is unique inside the workspace and is how other screens label the item.
+It is the seventh item reference issued in that workspace in 2026. Archived items from that year still count. It is unique inside the workspace and is how other screens label the item.
 
 </details>
 

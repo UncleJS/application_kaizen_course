@@ -43,7 +43,7 @@ By the end of this module you will be able to:
 
 "Be more careful" is a slogan. It does not say which check failed, or why Friday makes the check fail. Root cause work is how the cell earns the right to change the process.
 
-Open **Analysis → Root Cause**. The record must point at an item. Create **Pack Cell B late shipments** first if it does not exist. One item can have a root-cause record. The actions and the A3 then use the same cause, so the cell is not running three different stories.
+Open **Analysis → Root Cause**. The record must point at an item. Create **Pack Cell B late shipments** first if it does not exist. Keep one root-cause record on that item so the actions and the A3 use the same cause. The app will also save a second record on the same item.
 
 The method list includes 5-Why, Ishikawa / Fishbone, Fault Tree Analysis, 8D, Pareto Analysis, FMEA, and Simple (direct cause). This module teaches the two the screen is built to capture in detail: five whys, and the fishbone card. Pick **5-Why** or **Ishikawa / Fishbone** as the method. You can still fill both cards. The method names the one you are treating as primary.
 
@@ -82,7 +82,7 @@ Avoid causes in the statement. "Because people rush" belongs in a why, after you
 
 ## 3. Five whys
 
-Open the root-cause record. The **5 Whys** card is a list of rows. Each row has **Why** and a because. You can save at most five. Each why must be at least a few characters. **Save whys** writes the chain.
+Open the root-cause record. The **5 Whys** card is a list of rows. Each row has **Why** and **Because**. You can save at most five. Why must be at least 3 characters. Because may be left blank. Still write a because you saw or counted. **Save whys** writes the chain.
 
 Work from the problem statement, not from a favourite solution.
 
