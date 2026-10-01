@@ -92,13 +92,15 @@ Open **Analysis → Waste**, then create an observation. The card is **Observati
 | Field | Required | What to enter |
 |---|---|---|
 | Waste Type | Yes | One type from the list. The three-M tag is part of the choice |
-| Description | Yes, at least a few words | What you saw, where, and a rough size |
+| Description | Yes, at least 5 characters | What you saw, where, and a rough size |
 | Status | Yes | Draft while you are still writing. The status list is the item status list |
 | Observed Date | No | When you stood at the bench. Set it. A blank "now" is easy to misread later |
 | Assigned To | Yes | The person who will turn this into action. Maya for a bench sighting she will tally. Luis if the next step is a roster or a machine decision |
 | Linked Item | No | Link **Pack Cell B late shipments** once that item exists |
 
 There is no Area field on this form. Put the place in the description: "Pack Cell B, shared label printer, Friday 15:40, six parcels waiting."
+
+The status dropdown is the item status list. The app will accept a jump, including from Draft straight to Closed. Use **Draft** while you are still writing, then **Submitted** once Luis has seen it. On a waste observation the status is a label.
 
 **Log observation** saves the row. Open it later to edit, or archive it if it was a duplicate. Managers and above archive. Contributors create and update.
 

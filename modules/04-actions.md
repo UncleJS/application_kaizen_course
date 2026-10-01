@@ -57,7 +57,7 @@ Open **Actions**, then **New Action**.
 
 | Field | Required | What to write |
 |---|---|---|
-| Title | Yes | A verb and an object: "Count repacks for five shifts" |
+| Title | Yes, at least 3 characters | A verb and an object: "Count repacks for five shifts" |
 | Description | No | The done-looks-like test, in one or two sentences |
 | Linked Item | Yes | Pack Cell B late shipments, shown with its reference |
 | Status | Yes | Not Started, until someone begins |
@@ -65,7 +65,7 @@ Open **Actions**, then **New Action**.
 | Due date | No | Set one. Without it, the action cannot become overdue, and the dashboard cannot nag |
 | Assigned To | Yes | One active member of the workspace |
 
-A title such as "Help with Friday" cannot be finished. "Print Friday's insert list before the shift starts" can. The description states the evidence: a photo of the list on the bench, or a tally sheet attached in words.
+Save with **Create action**. A title shorter than 3 characters is rejected. A title such as "Help with Friday" cannot be finished. "Print Friday's insert list before the shift starts" can. The description states the evidence: a photo of the list on the bench, or a tally sheet attached in words.
 
 The assignee must be an active member. If Maya is missing from the list, an admin adds her under **Users** before you save. Module 13 covers that setup.
 
@@ -99,7 +99,7 @@ You cannot move a Complete action back to In Progress. If the work must be repea
 
 ## 4. Overdue means the date has passed
 
-**Dashboard** shows **Overdue Actions** as its own card and list. An action is overdue when it has a due date in the past and it is not finished. That is the cell's andon for improvement work: the signal that a promise slipped.
+**Dashboard** shows **Overdue Actions** as its own card and list. An action is overdue when its due date is before today's date in UTC and it is not finished. The clock time on the due date does not matter. A due date of today is not overdue yet. That signal is the cell's andon for improvement work: a promise has slipped.
 
 Luis's morning pass:
 

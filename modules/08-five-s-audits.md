@@ -8,6 +8,8 @@
 
 > 5S makes the normal state obvious. The app holds that standard as a template, and holds each visit as a scored run. A weak score becomes an item.
 
+Before Area shows Pack Cell B on a template, Priya creates that area. The short setup is in [Module 02](02-navigating-the-app.md). [Module 13](13-governance-and-sustain.md) is the full lesson.
+
 ---
 
 ## Learning outcomes
@@ -71,7 +73,7 @@ Sort decides what may stay. Set in order decides where it stays. Shine is inspec
 
 ## 3. Build a template
 
-Open **Events & Audits → 5S Audits**. The page has two tabs: **Audit Runs** and **Templates**. Create the template first.
+Open **Events & Audits → 5S Audits**. The page has two tabs: **Audit Runs** and **Templates**. Create the template first. Save it with **Create Template**.
 
 | Field | Required | Example |
 |---|---|---|
@@ -85,10 +87,10 @@ Then add questions. Each question has:
 |---|---|---|
 | 5S Pillar | Yes | Set in Order (Seiton) |
 | Max Score | No | 3 |
-| Question | Yes | Today's insert bin is the only insert bin on the bench |
+| Question | Yes, at least 5 characters | Today's insert bin is the only insert bin on the bench |
 | Guidance | No | Score 0 if yesterday's inserts are still in reach. Score 3 if the bin label matches today's pick list |
 
-Use a small max score and write the guidance so two auditors would give the same number. A question without guidance becomes a mood.
+The form starts **Max Score** at 5. A blank value is stored as 5. Use a small max score and write the guidance so two auditors would give the same number. A question without guidance becomes a mood. A question shorter than 5 characters is rejected.
 
 A starter set for this cell:
 
@@ -104,7 +106,7 @@ A starter set for this cell:
 
 ## 4. Run and score
 
-On **Audit Runs**, create a run.
+On **Audit Runs**, create a run. Save it with **Start audit run**.
 
 | Field | Required | Example |
 |---|---|---|
@@ -114,11 +116,11 @@ On **Audit Runs**, create a run.
 | Auditor | Yes | Luis Ortega, or Maya on the weeks she audits the other station |
 | Notes | No | Anything the scores do not capture |
 
-Audit-run statuses are **Scheduled**, **In Progress**, and **Complete**.
+Audit-run statuses are **Scheduled**, **In Progress**, and **Complete**. The app does not reject a jump between them. Still start at Scheduled, move to In Progress while you score, and set Complete when the scores are in.
 
-Open the run's score page. Each question shows its max score. Enter a score from 0 up to that max, a note, and a photo if the bench needs evidence. **Save** stores the scores. Mark the run complete when every question you intended to score has a number.
+Open the run's score page. Each question shows its max score. Enter a score from 0 up to that max, a note, and a photo if the bench needs evidence. **Save Scores** stores the scores. Mark the run complete when every question you intended to score has a number.
 
-The photo is for the condition you found, and later for the condition after the action. Take it at the station, not from a tidy corner that was prepared for the audit.
+The photo is for the condition you found, and later for the condition after the action. Take it at the station, not from a tidy corner that was prepared for the audit. The file must be JPEG, PNG, or WebP, and no larger than 5 MB.
 
 A run started from a template with no questions has nothing to score. Add questions to the template, then start a new run.
 
@@ -181,7 +183,7 @@ The insert-bin question, max score 3, is scored 0. Photo shows two bins. Write t
 - Type: Problem / Defect
 - Action title: Leave only today's insert bin at the station
 - Assignee: Maya Chen
-- Set the audit run to Complete after the scores are saved.
+- Press **Save Scores**, then set the audit run to Complete.
 
 </details>
 

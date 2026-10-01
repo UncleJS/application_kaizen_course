@@ -14,7 +14,9 @@
 
 ## Summary
 
-This course is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). You may share and adapt the material for non-commercial purposes if you give appropriate credit and license adaptations under the same terms.
+Copyright (c) 2026 UncleJs.
+
+This course is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). You may share and adapt the material for non-commercial purposes if you give appropriate credit and license adaptations under the same terms. The license text below is the Creative Commons public license, unmodified.
 
 [↑ Back to index](#table-of-contents)
 
@@ -23,8 +25,6 @@ This course is licensed under Creative Commons Attribution-NonCommercial-ShareAl
 ## License text
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-
-Copyright (c) 2026 UncleJs
 
 =======================================================================
 

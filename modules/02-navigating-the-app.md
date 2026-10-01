@@ -32,7 +32,7 @@ By the end of this module you will be able to:
   - [Overview](#overview)
   - [Work Items](#work-items)
   - [Analysis](#analysis)
-  - [Events and Audits](#events-and-audits)
+  - [Events & Audits](#events--audits)
   - [Performance](#performance)
   - [Guide, glossary, and profile](#guide-glossary-and-profile)
   - [Admin](#admin)
@@ -57,7 +57,7 @@ Open the sign-in page. The form is labelled **Sign in** and asks for three thing
 
 The workspace is the boundary. Maya's Pack Cell B items stay in Northline. Another company's records do not appear in her lists.
 
-After eight failed attempts in fifteen minutes, sign-in pauses for that email, workspace, and network address. A successful sign-in clears the pause. Use **Sign out** at the bottom of the sidebar when you leave a shared computer. Signing out revokes the session.
+After eight failed attempts in fifteen minutes, sign-in pauses for that email, workspace, and network address. A successful sign-in clears the pause. A session lasts eight hours. When it ends, the app signs you out. Use **Sign out** at the bottom of the sidebar when you leave a shared computer. Signing out revokes the session.
 
 If you land in the wrong workspace, sign out and choose the workspace again. Your role is per workspace. Priya can be an admin in Northline and a viewer somewhere else.
 
@@ -87,16 +87,20 @@ A viewer who tries to create an item is refused. That is the app protecting the 
 
 ## 3. The sidebar
 
-The brand mark is 改善 and the word Kaizen. Collapse the sidebar with the panel control if you want icons only. **Collapse all** closes every group.
+The brand mark is 改善 and the word Kaizen. Collapse the sidebar with the panel control if you want icons only. **Collapse all** closes every group. The lists under these pages have a search box. Type part of a title, such as Pack Cell B, to narrow the rows.
 
 ### Overview
 
 | Page | Use it for |
 |---|---|
-| Dashboard | Your open items, overdue actions, counts by type, and active kaizen events |
+| Dashboard | Your open items, overdue actions, counts by type, and kaizen events that are not archived |
 | Stats | The longer picture: items opened against closed, benefits, causes, waste, actions, 5S scores, and who owns the work |
 
-Dashboard is today's board. Stats is the check across the workspace. Module 07 reads both in detail.
+**Active kaizen events** counts every event that has not been archived. Planned, In Progress, Complete, and Cancelled all stay in that count until someone archives the event. Open the event to read its status.
+
+Below the four cards, Dashboard also shows **My Items**, **Overdue Actions**, **Items by Status**, **Team Workload** (open items per person), **Upcoming Due** (the next 14 days), and **Recent Activity**. Module 07 reads the board in detail.
+
+Dashboard is today's board. Stats is the check across the workspace.
 
 ### Work Items
 
@@ -114,7 +118,7 @@ Dashboard is today's board. Stats is the check across the workspace. Module 07 r
 | Waste | Muda, muri, and mura observations |
 | A3 Reports | The one-page story, with print |
 
-### Events and Audits
+### Events & Audits
 
 | Page | Use it for |
 |---|---|
@@ -136,7 +140,18 @@ Dashboard is today's board. Stats is the check across the workspace. Module 07 r
 
 ### Admin
 
-Admins see **Users**, **Areas**, **Teams**, and **Lookups**. Super admins also see **Tenants**. Module 13 is the setup lesson. Until those records exist, the Assigned To, Area, and Team lists on later forms are empty.
+Admins see **Users**, **Areas**, **Teams**, and **Lookups**. Super admins also see **Tenants**. [Module 13](13-governance-and-sustain.md) is the full setup lesson. Until those records exist, the Assigned To, Area, and Team lists on later forms are empty.
+
+Priya sets the workspace up before anyone logs:
+
+| Record | What she saves | Button |
+|---|---|---|
+| Area | Pack Cell B | **Create Area** |
+| Team | Packing | **Create Team** |
+| User | Maya Chen, role Contributor | **Create User** |
+| User | Luis Ortega, role Manager, if he is not already a user | **Create User** |
+
+Each person then opens **Profile** and changes the temporary password. Later modules that ask for an area or a team assume this box is done.
 
 [↑ Back to index](#table-of-contents)
 
@@ -149,7 +164,7 @@ Luis can run the cell's morning check from Overview:
 1. Open **Dashboard**.
 2. Read **Overdue Actions**. Anything past its due date is red enough to ask about today.
 3. Read **My Items** and the open-by-type count.
-4. Open **Active kaizen events** if a burst is in progress.
+4. Open **Kaizen Events** and read the status. The Dashboard count includes every event that is not archived, so a Planned or Complete event still adds to the number.
 5. Once a week, open **Stats** and look at benefit realisation and the 5S trend.
 
 That pass is visual management for the improvement system itself. The work of the cell is still on the bench. The board tells you which improvement is stuck.

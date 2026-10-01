@@ -8,6 +8,8 @@
 
 > A kaizen event is a few days with a scope, a team, and a list of items that will be finished before the team goes back to the normal roster.
 
+Before Area and Team show Pack Cell B and Packing, Priya creates them. The short setup is in [Module 02](02-navigating-the-app.md). [Module 13](13-governance-and-sustain.md) is the full lesson.
+
 ---
 
 ## Learning outcomes
@@ -57,7 +59,7 @@ Skip the event label when one action on one item is enough. A calendar block doe
 
 ## 2. Create the event
 
-Open **Events & Audits → Kaizen Events**, then create one.
+Open **Events & Audits → Kaizen Events**, then create one. Save with **Create Event**.
 
 | Field | Required | Pack Cell B example |
 |---|---|---|
@@ -70,7 +72,7 @@ Open **Events & Audits → Kaizen Events**, then create one.
 | Start Date | No | The Tuesday you will actually be on the bench |
 | End Date | No | The Thursday you will review the first tally |
 
-Event statuses are **Planned**, **In Progress**, **Complete**, and **Cancelled**.
+Event statuses are **Planned**, **In Progress**, **Complete**, and **Cancelled**. The app does not reject a jump between them. The sequence is still the practice.
 
 **Planned** means the dates and the owner exist, and the items are being linked. **In Progress** means the days have started. Set that status on the morning of the start date, not a week early. A long "in progress" event is a project with a costume.
 
@@ -108,7 +110,7 @@ A practical shape for the three days:
 | Wednesday | Trial the insert check. Time the printer queue. Draft the Friday cap with planning | Actions move to In Progress or Complete. A3 implementation plan matches the actions |
 | Thursday | Agree what "done this week" means. Write follow-up. Leave the benefit actual blank until next week's count | Event still In Progress if the check is next week. A3 stays In Review until results exist |
 
-Dashboard's **Active kaizen events** card should show this event while it is in progress. If it does not, the status is still Planned.
+Dashboard's **Active kaizen events** card counts events that have not been archived. Planned, In Progress, Complete, and Cancelled all add to that number. A missing count means the event was archived, or it was saved in another workspace. To see whether this burst is running, open the event and read the status.
 
 Keep a short daily note in the event description or on the A3: what you saw, what you decided, what is blocked. The history on the items will not capture a sentence you only said aloud.
 

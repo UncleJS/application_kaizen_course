@@ -43,7 +43,7 @@ By the end of this module you will be able to:
 
 An A3 is named for a paper size. The constraint that matters is the single story. Anyone who was not at the bench should be able to read background, current state, goal, cause, countermeasure, plan, result, and follow-up without a second document.
 
-Open **Analysis → A3 Reports**. The report can stand alone, and it should still be linked to the item so the actions, the benefit, and the cause stay on one problem. Link the kaizen event as well when the report is the record of a burst. The event link is stored with the report. If you do not see it on the create form, set the item link first and name the event in Background.
+Open **Analysis → A3 Reports**. The report can stand alone, and it should still be linked to the item so the actions, the benefit, and the cause stay on one problem. The create form has **Linked Item** and no event field. When the report is the record of a burst, name the event in Background.
 
 [↑ Back to index](#table-of-contents)
 
@@ -51,7 +51,7 @@ Open **Analysis → A3 Reports**. The report can stand alone, and it should stil
 
 ## 2. Create the report
 
-**New A3** includes:
+Open **New A3** and save with **Create A3**. The form includes:
 
 | Field | Required | When you fill it |
 |---|---|---|
@@ -69,6 +69,8 @@ Open **Analysis → A3 Reports**. The report can stand alone, and it should stil
 **Results** and **Follow-up** are on the edit page. Leave them until Check has happened. Writing a result on day one is a wish.
 
 A3 statuses follow the same idea as root cause: **Draft → In Review → Approved → Closed**. Move to **In Review** when the story is ready for Maya to challenge. **Approved** means the cell will work the plan. **Closed** means results and follow-up are written and the item has been verified or the report is filed as the record of the attempt.
+
+The app does not enforce that sequence. Any of the four statuses can be saved from any of the others. Follow the sequence anyway, so a Closed report is one that has Results.
 
 [↑ Back to index](#table-of-contents)
 

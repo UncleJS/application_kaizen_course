@@ -24,6 +24,7 @@
   - [Expert](#expert)
 - [Glossary](#glossary)
 - [How the pages are organised](#how-the-pages-are-organised)
+- [App this course matches](#app-this-course-matches)
 - [License](#license)
 
 ---
@@ -89,7 +90,9 @@ People you will assign in the app:
 | Luis Ortega | Manager | Cell lead |
 | Priya Shah | Admin | Improvement lead for the Northline workspace |
 
-When an exercise says "log this", use these facts. Keep the same title stem, **Pack Cell B late shipments**, so the records stay easy to find.
+When an exercise says "log this", use these facts. Start every title with **Pack Cell B**. The main item stays **Pack Cell B late shipments**. Other records add their own noun, such as **Pack Cell B repacks** or **Pack Cell B insert bins mixed**.
+
+The worked path is the Friday printer queue. Monday's peak and the shared tape machine stay in the case as extra facts, for a second observation when an exercise asks for one.
 
 [↑ Back to index](#table-of-contents)
 
@@ -158,6 +161,16 @@ Short definitions, each pointing at the module that teaches the term, are in [GL
 ## How the pages are organised
 
 Every page has a table of contents at the top. At the end of each section there is a link back to that index. Module pages also link to the previous module, the next module, and this course home.
+
+[↑ Back to index](#table-of-contents)
+
+---
+
+## App this course matches
+
+Screen names, fields, and status rules were checked against the Kaizen app on 1 Oct 2026. Where a screen counts or saves something in a surprising way, the module says what that screen does.
+
+Later edits are listed in [CHANGELOG.md](CHANGELOG.md).
 
 [↑ Back to index](#table-of-contents)
 

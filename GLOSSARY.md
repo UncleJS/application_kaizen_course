@@ -24,6 +24,7 @@ Short definitions for the words used in this course. Follow the module link when
 - [K](#k)
 - [L](#l)
 - [M](#m)
+- [O](#o)
 - [P](#p)
 - [R](#r)
 - [S](#s)
@@ -41,7 +42,9 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Admin.** A workspace role that can manage users, areas, teams, and lookups. See [Module 02](modules/02-navigating-the-app.md) and [Module 13](modules/13-governance-and-sustain.md).
 
-**Archive.** The way a record is retired. The row stays, with an archived time, and can no longer be edited. See [Module 13](modules/13-governance-and-sustain.md).
+**Andon.** A signal that something is abnormal and should be looked at now. On the dashboard, an overdue action is that signal for improvement work. See [Module 04](modules/04-actions.md).
+
+**Archive.** The way a record is retired. The row stays, with an archived time, and can no longer be edited. See [Module 03](modules/03-improvement-items.md) and [Module 13](modules/13-governance-and-sustain.md).
 
 **Assigned to.** The person accountable for the record. Required on items, actions, and most other creates. See [Module 03](modules/03-improvement-items.md).
 
@@ -77,7 +80,7 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Daily kaizen.** A small improvement made by the people who do the work, logged as an item and a few actions. See [Module 01](modules/01-kaizen-and-the-app.md).
 
-**Dashboard.** The Overview page for your open items, overdue actions, and active kaizen events. See [Module 02](modules/02-navigating-the-app.md) and [Module 07](modules/07-kpis-and-stats.md).
+**Dashboard.** The Overview page for your open items, overdue actions, items by status, and kaizen events that have not been archived. See [Module 02](modules/02-navigating-the-app.md) and [Module 07](modules/07-kpis-and-stats.md).
 
 **Draft.** The first status for an item, an RCA, or an A3. The record exists and is still being written. See [Module 03](modules/03-improvement-items.md).
 
@@ -137,6 +140,8 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Kaizen.** Change for the better, practised as everyday work. See [Module 01](modules/01-kaizen-and-the-app.md).
 
+**Kaizen burst.** A starburst on a value-stream map that marks the delay you will turn into an item. The canvas does not create the item for you. See [Module 11](modules/11-value-stream.md).
+
 **Kaizen event.** A short, focused burst with dates, an owner, an area, a team, and linked items. See [Module 12](modules/12-kaizen-events.md).
 
 **KPI.** A named measure with a unit, a direction (higher is better or lower is better), a baseline, a target, and dated entries. See [Module 07](modules/07-kpis-and-stats.md).
@@ -149,7 +154,7 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Lead time.** The elapsed time from start to finish of a step or a stream, including waiting. Entered on a value-stream node. See [Module 11](modules/11-value-stream.md).
 
-**Lookup.** A shared list the forms use: item types, categories, priorities, impacts, likelihoods, benefit types, and waste types. Admins maintain them under **Lookups**. See [Module 13](modules/13-governance-and-sustain.md).
+**Lookup.** A shared list the forms use: item types, categories, priorities, impacts, likelihoods, benefit types, and waste types. Admins can add item types, categories, and benefit types. Priorities, impacts, likelihoods, and waste types stay locked. See [Module 13](modules/13-governance-and-sustain.md).
 
 [↑ Back to index](#table-of-contents)
 
@@ -164,6 +169,14 @@ Short definitions for the words used in this course. Follow the module link when
 **Mura.** Unevenness: peaks and troughs in the workload. See [Module 05](modules/05-waste.md).
 
 **Muri.** Overburden: people or equipment pushed past a steady pace. See [Module 05](modules/05-waste.md).
+
+[↑ Back to index](#table-of-contents)
+
+---
+
+## O
+
+**Open.** The benefit badge before someone presses Verify. After that the badge reads Verified. See [Module 06](modules/06-benefits.md).
 
 [↑ Back to index](#table-of-contents)
 
@@ -184,6 +197,8 @@ Short definitions for the words used in this course. Follow the module link when
 **Reference number.** The item id the app assigns, in the form `KZ-YYYY-NNNN`, unique inside the workspace. See [Module 03](modules/03-improvement-items.md).
 
 **Respect for people.** The people who do the work are the ones who should see the problem and help fix it. See [Module 01](modules/01-kaizen-and-the-app.md).
+
+**Risk score.** Impact's place on its list times likelihood's place on its list, shown on an item when both are set. Both lists start at 1. See [Module 03](modules/03-improvement-items.md).
 
 **Root cause.** The cause that, once removed, stops the problem returning. Marked on a fishbone factor or reached by the fifth why. See [Module 09](modules/09-root-cause.md).
 
@@ -206,6 +221,8 @@ Short definitions for the words used in this course. Follow the module link when
 ## T
 
 **Tenant.** A workspace. You choose it on the sign-in page. Records in one workspace stay in that workspace. See [Module 02](modules/02-navigating-the-app.md).
+
+**TPS Guide.** The longer Toyota Production System reading inside the app, at `/guide`. This course is the working path through the screens. See [Module 01](modules/01-kaizen-and-the-app.md) and [Module 02](modules/02-navigating-the-app.md).
 
 [↑ Back to index](#table-of-contents)
 

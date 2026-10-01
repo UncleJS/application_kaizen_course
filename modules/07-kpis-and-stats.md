@@ -8,6 +8,8 @@
 
 > A benefit records one improvement. A KPI records the measure every week, whether or not an item is open. Dashboard and Stats tell you whether the system is keeping up.
 
+Before Area and Team show Pack Cell B and Packing, Priya creates them. The short setup is in [Module 02](02-navigating-the-app.md). [Module 13](13-governance-and-sustain.md) is the full lesson.
+
 ---
 
 ## Learning outcomes
@@ -52,7 +54,7 @@ Both can use 86 as the starting point and 98 as the aim. They answer different q
 
 ## 2. Create a KPI
 
-Open **Performance → KPIs**, then create one.
+Open **Performance → KPIs**, then create one. Save with **Create KPI**. The name needs at least 2 characters.
 
 | Field | Required | Pack Cell B on-time example |
 |---|---|---|
@@ -122,14 +124,20 @@ Safety, quality, delivery, cost, and people (often called SQDCP) are a useful ch
 
 **Overview → Dashboard** is today's board:
 
-| Card | Question it answers |
+| Card or section | Question it answers |
 |---|---|
 | My open items | What is still on me? |
-| Overdue actions | Which promises slipped? |
+| Overdue actions | Which promises slipped? The due date is before today's UTC date, and the action is not finished |
 | Open by type | Are we logging problems, ideas, or incidents? |
-| Active kaizen events | Is a burst running? |
+| Active kaizen events | How many events are not archived? Planned, In Progress, Complete, and Cancelled all count. Open the event to read its status |
+| My Items | The same open items, as a list |
+| Overdue Actions | The same late promises, with due dates |
+| Items by Status | How the backlog sits across Draft, In Progress, Closed, and the rest |
+| Team Workload | Open items per person. The title says team. The rows are people |
+| Upcoming Due | Items due in the next 14 days |
+| Recent Activity | The latest saves in the workspace |
 
-Below the cards, lists repeat **My Items** and **Overdue Actions**, with due dates. A red due date is the improvement system's signal to stop and look, in the same spirit as jidoka: the abnormal state should be obvious.
+A red due date is the improvement system's signal to stop and look, in the same spirit as jidoka: the abnormal state should be obvious.
 
 Use the dashboard at the start of the shift. It will not show the on-time percentage. That number is the KPI entry.
 

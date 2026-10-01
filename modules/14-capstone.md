@@ -15,7 +15,7 @@
 By the end of this module you will be able to:
 
 - Run the full loop in the app without skipping the check
-- Keep one title stem so every record can be found
+- Start every title with Pack Cell B so every record can be found
 - Say which status each record should hold at the end
 - Name what you will still review a month later
 
@@ -67,33 +67,39 @@ Stand at Pack Cell B on a Friday. Count parcels waiting at the printer. Note cre
 In the app:
 
 - **Waste**: one observation for waiting or overburden at the printer, one for defects if you saw repacks, one for unevenness if you have the weekly pattern. Description names Pack Cell B and the time of day. Assigned to Maya or Luis. Status Draft until the item exists, then link the item.
-- **Value Stream**: map **Pack Cell B pack flow**, map state **Current State**, area Pack Cell B, owner Luis. Print node cycle time and Friday lead time filled in. A kaizen burst on the queue. Save the canvas.
+- **Value Stream**: map **Pack Cell B pack flow**, map state **Current State**, area Pack Cell B, owner Luis. Save the map with **Create Map**. Print node cycle time and Friday lead time filled in. A kaizen burst on the queue. New links are **Push Arrow**. **Save** the canvas.
 
 ### Own it
 
-- **Items**: title **Pack Cell B late shipments**, type **Problem / Defect**, category **Delivery**, priority **High**, impact **Significant**, likelihood **Almost Certain**, status **Draft** then **Submitted**. Assigned to Luis. Description holds 86%, 98%, 7 per 100, and the map's lead time.
+- **Items**: title **Pack Cell B late shipments**, type **Problem / Defect**, category **Delivery**, priority **High**, impact **Significant**, likelihood **Almost Certain**. Assigned to Luis. Description holds 86%, 98%, 7 per 100, and the map's lead time. Save with **Create item**. The title needs at least 3 characters.
 - Reference number: write down the `KZ-` value. You will use it when you link other records.
 
-Move the item to **Accepted** when Luis agrees the cell will work on it.
+The app rejects an item status that skips a step. Walk the main line, one save at a time:
+
+1. **Draft** while the facts are still being written.
+2. **Submitted** when the item is ready for Luis.
+3. **Under Review** while Luis checks the gap and the owner.
+4. **Accepted** when the cell agrees to work on it.
+5. **In Progress** when the actions start. Accepted cannot jump to Verified. Set In Progress before you treat the work as underway.
 
 ### Explain it
 
-- **Root Cause**: linked to the item, method **5-Why**, lead analyst Luis, problem statement with the gap and the place, no countermeasure in the statement. Save a why chain that a packer recognises. Add fishbone factors. Tick root cause on the Friday peak, the shared printer, or both, and be able to say which actions follow which tick. Status **Approved** before the event spends the roster.
-- **A3 Reports**: title **Pack Cell B late shipments**, owner Luis, linked item set. Background, current state, goal (98% and 2 per 100), root cause summary, countermeasures, implementation plan. Status **Approved** when Maya has challenged the current state. Leave Results and Follow-up blank.
+- **Root Cause**: linked to the item, method **5-Why**, lead analyst Luis, problem statement with the gap and the place, no countermeasure in the statement. The name needs 3 to 160 characters. The problem statement needs at least 10. Save with **Create RCA**. Save a why chain that a packer recognises. Add fishbone factors. Tick root cause on the Friday peak, the shared printer, or both, and be able to say which actions follow which tick. The app will accept any RCA status. Still set **Approved** only after the chain has been read at the bench, and before the event spends the roster.
+- **A3 Reports**: title **Pack Cell B late shipments**, owner Luis, linked item set. Save with **Create A3**. The form has no event field. Name the event in Background. Fill current state, goal (98% and 2 per 100), root cause summary, countermeasures, and implementation plan. The app will accept any A3 status. Still walk **Draft**, then **In Review** when Maya can challenge the current state, then **Approved** when the cell accepts the story. Leave Results and Follow-up blank.
 
 ### Do it
 
-- **Actions** on the item, each **Not Started** until the day it starts, each with a due date: Maya's five-shift tally, Luis's queue timing, Maya's insert-check trial, Luis's Friday cap with planning.
-- **Kaizen Events**: **Pack Cell B Friday flow**, status **Planned** then **In Progress** on the start morning, area Pack Cell B, team Packing, dates set, items linked. Out of scope written in the description.
-- **5S Audits**: template **Pack Cell B weekly 5S** with a question for the insert check and a question for a single insert bin. Run it during the event. Score it. Photo the bench. Complete the run. Open an item only for a question that failed.
+- **Actions** on the item, each saved with **Create action**, each **Not Started** until the day it starts, each with a due date: Maya's five-shift tally, Luis's queue timing, Maya's insert-check trial, Luis's Friday cap with planning. Move the item to **In Progress** when the first action starts.
+- **Kaizen Events**: **Pack Cell B Friday flow**, saved with **Create Event**, status **Planned** then **In Progress** on the start morning, area Pack Cell B, team Packing, dates set, items linked. Out of scope written in the description. The app will accept any event status. Still use Planned until the morning the team is on the bench.
+- **5S Audits**: template **Pack Cell B weekly 5S**, saved with **Create Template**, with a question for the insert check and a question for a single insert bin. Each question needs at least 5 characters. Start the run with **Start audit run**. Score it and press **Save Scores**. Photo the bench. Set the run to Complete. Open an item only for a question that failed.
 
 ### Check it
 
-- **Benefits**: on the item, quality improvement for repacks (baseline 7, target 2, unit repacks / 100) and a second benefit or **Other** for on-time percent (baseline 86, target 98). Actual stays empty until the week after the change. Then enter the real number and press **Verify**.
-- **KPIs**: **Pack Cell B on-time ship**, higher is better, and **Pack Cell B repacks per 100**, lower is better. Area and team set. Entries for the baseline week and the week after. Targets stay at 98 and 2.
+- **Benefits**: on the item, saved with **Create benefit**. Quality improvement for repacks (baseline 7, target 2, unit repacks / 100) and **Other** for on-time percent (baseline 86, target 98, unit `% on time`). Actual stays empty until the week after the change. Then enter the real number and press **Verify**.
+- **KPIs**: **Pack Cell B on-time ship**, higher is better, and **Pack Cell B repacks per 100**, lower is better. Save each with **Create KPI**. Area and team set. Entries for the baseline week and the week after. Targets stay at 98 and 2.
 - **Stats**: read Benefit Realisation, Waste Heatmap, and Actions Health before you call the event done.
 
-If actuals moved and the cell accepts them, set the item to **Verified**. Edit the A3 **Results** and **Follow-up**. If the target is met and the new way is in use, set the item to **Closed** and the A3 to **Closed**. Set the event to **Complete**.
+If actuals moved and the cell accepts them, the item is already **In Progress**. Move it to **Verified**. Edit the A3 **Results** and **Follow-up**, then set the A3 to **Closed**. If the target is met and the new way is in use, move the item from **Verified** to **Closed**. Set the event to **Complete**.
 
 ### Keep it
 
@@ -145,11 +151,13 @@ That month-later pass is kaizen. The app is useful because the first story is st
 
 ### Exercise 14.1 — Put the records in order
 
-Number these from 1 to 8 in the order you would first create or first complete them. Ties are allowed when two records are started together.
+Number these from 1 to 10 in the order you would first create or first complete them. Ties are allowed when two records are started together.
 
 - Verify the benefit
 - Save the current-state map
 - Create the item in Draft
+- Move the item through Submitted, Under Review, and Accepted
+- Move the item to In Progress
 - Link items on the kaizen event
 - Approve the root-cause record
 - Add actions
@@ -159,7 +167,7 @@ Number these from 1 to 8 in the order you would first create or first complete t
 <details>
 <summary>Answer</summary>
 
-A sound order: save the current-state map and create the item in Draft together (see, then own). Enter the KPI baseline as soon as the 86% figure is agreed. Approve the root cause. Add actions. Link those items on the event before or as the event starts. Verify the benefit only after the actual exists. Close the item last. Small swaps between the map and the draft item are fine. Closing before verify is not.
+A sound order: save the current-state map and create the item in Draft together (see, then own). Enter the KPI baseline as soon as the 86% figure is agreed. Move the item through Submitted, Under Review, and Accepted. Approve the root cause. Add actions, and move the item to In Progress when the first action starts. Link those items on the event before or as the event starts. Verify the benefit only after the actual exists. Close the item last, and only from Verified. Small swaps between the map and the draft item are fine. Skipping Under Review, or closing before verify, is not.
 
 </details>
 

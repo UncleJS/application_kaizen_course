@@ -45,7 +45,7 @@ By the end of this module you will be able to:
 
 Open **Analysis → Root Cause**. The record must point at an item. Create **Pack Cell B late shipments** first if it does not exist. One item can have a root-cause record. The actions and the A3 then use the same cause, so the cell is not running three different stories.
 
-The method list includes 5-Why, Ishikawa / Fishbone, Fault Tree, 8D, Pareto, FMEA, and Simple (direct cause). This module teaches the two the screen is built to capture in detail: five whys, and the fishbone card. Pick **5-Why** or **Ishikawa / Fishbone** as the method. You can still fill both cards. The method names the one you are treating as primary.
+The method list includes 5-Why, Ishikawa / Fishbone, Fault Tree Analysis, 8D, Pareto Analysis, FMEA, and Simple (direct cause). This module teaches the two the screen is built to capture in detail: five whys, and the fishbone card. Pick **5-Why** or **Ishikawa / Fishbone** as the method. You can still fill both cards. The method names the one you are treating as primary.
 
 [↑ Back to index](#table-of-contents)
 
@@ -53,13 +53,13 @@ The method list includes 5-Why, Ishikawa / Fishbone, Fault Tree, 8D, Pareto, FME
 
 ## 2. Create the record
 
-**New RCA** asks for:
+Open **New RCA** and save with **Create RCA**. The form asks for:
 
 | Field | Required | Pack Cell B example |
 |---|---|---|
 | Linked Item | Yes | Pack Cell B late shipments |
-| Name | Yes, a short name | Friday printer queue and repacks |
-| Problem Statement | Yes | See the pattern below |
+| Name | Yes, 3 to 160 characters | Friday printer queue and repacks |
+| Problem Statement | Yes, at least 10 characters | See the pattern below |
 | RCA Method | Yes | 5-Why |
 | Status | Yes | Draft |
 | Lead Analyst | Yes | Luis Ortega, with Maya in the conversation |
@@ -143,6 +143,8 @@ Use this sequence:
 | Closed | The item that used this cause has been verified, or the record is finished as a thinking document |
 
 Read the chain out loud at the bench before **Approved**. If Maya says the fourth why is wrong, the status stays **In Review** and the why changes. An approved cause that the packer does not recognise will produce actions nobody believes.
+
+Items and actions reject a status that skips a step. A root-cause record does not. The app will save any of these four statuses from any of the others. The sequence above is the practice. An Approved record with an empty chain is a bad record the form will still accept.
 
 Archive, for managers and above, is for a duplicate record. Closing is for a record that did its job.
 

@@ -69,7 +69,7 @@ Visual management means the abnormal state is obvious without a speech.
 | A benefit still Open with no actual | The benefit badge, and Stats → Benefit Realisation |
 | A waste type that keeps returning | Stats → Waste Heatmap |
 | A 5S score that slid | Stats → 5S Score Trend |
-| An event that is still running | Dashboard → Active kaizen events |
+| An event still on the books | Dashboard → Active kaizen events. The count is every event that is not archived. Open the event to see whether it is In Progress |
 | A KPI on the wrong side of its target | The KPI's entries against Target Value and Direction |
 
 Priya does not need a new poster for the improvement system. She needs these pages opened on a rhythm: Luis daily on the dashboard, Priya weekly on Stats. The bench still needs its own visual standard, the marked homes from Module 08, because the app is not mounted above the printer.
@@ -82,9 +82,9 @@ Priya does not need a new poster for the improvement system. She needs these pag
 
 Admins see **Areas** and **Teams** in the sidebar.
 
-**New Process Area** asks for a name and a description. Create **Pack Cell B** before you expect it on a KPI, a value-stream map, a kaizen event, or an audit template. The tenant is the workspace you are signed into. A super admin can choose a different tenant on that form.
+**New Process Area** asks for a name and a description. Save with **Create Area**. Create **Pack Cell B** before you expect it on a KPI, a value-stream map, a kaizen event, or an audit template. The tenant is the workspace you are signed into. A super admin can choose a different tenant on that form.
 
-**New Team** is the same shape. Create **Packing** so events and KPIs can name the team.
+**New Team** is the same shape. Save with **Create Team**. Create **Packing** so events and KPIs can name the team.
 
 Areas and teams are labels for filters and ownership. They do not assign the work by themselves. **Assigned To** on each record is still a person.
 
@@ -94,9 +94,11 @@ Areas and teams are labels for filters and ownership. They do not assign the wor
 
 ## 4. Users and roles
 
-**Admin → Users → Add User** asks for first name, last name, email, a temporary password of at least 8 characters, a role, and, for a super admin, the tenant.
+**Admin → Users → Add User** asks for first name, last name, email, a temporary password of at least 8 characters, a role, and, for a super admin, the tenant. Save with **Create User**.
 
 Create Maya as **Contributor**, Luis as **Manager**, and keep Priya as **Admin**. Tell each person to open **Profile** and change the temporary password. The change requires the current password.
+
+On the user, **Access** is **Active** or **Suspended**. Suspending signs that person out. The app refuses to suspend the last active admin in the workspace. Archive is a separate retirement: the row stays, and the person leaves the Assigned To list. Use **Suspended** to stop a sign-in while the person might return. Use **Archive** when they have left the cell.
 
 Role choice is a sustain decision:
 
@@ -106,7 +108,7 @@ Role choice is a sustain decision:
 | Maya to viewer | The person closest to the work cannot log the item |
 | Luis to contributor | He cannot archive a duplicate |
 
-Remove a person from the workspace when they leave the cell, so they disappear from **Assigned To**. Deactivating membership is an admin act. Leaving old names in the list produces items owned by people who will not see them.
+When someone leaves the cell, suspend them and then archive the user if they should disappear from **Assigned To**. Leaving old names in the list produces items owned by people who will not see them.
 
 **Tenants**, visible to super admins, is how a second site gets its own workspace. Northline's Pack Cell B records stay in the Northline workspace. Do not share one workspace across companies to "keep the list short". The boundary is the point.
 
@@ -116,21 +118,21 @@ Remove a person from the workspace when they leave the cell, so they disappear f
 
 ## 5. Lookups
 
-**Admin → Lookups** edits the lists the forms use:
+**Admin → Lookups** shows the lists the forms use:
 
-- Item types
-- Categories
-- Priorities
-- Impacts
-- Likelihoods
-- Benefit types
-- Waste types
+| List | What an admin can do |
+|---|---|
+| Item types | Add a row |
+| Categories | Add a row |
+| Benefit types | Add a row. A new row needs a code, a label, and a sort order |
+| Priorities | Read only. The system list stays locked |
+| Impacts | Read only |
+| Likelihoods | Read only |
+| Waste types | Read only. The eight muda types, plus muri and mura, stay as seeded |
 
-Some rows are system rows and stay locked. You can add a row when the cell needs a word the list does not have. A new benefit type needs a code, a label, and a sort order.
+Add a benefit type, item type, or category only when people are already mis-coding records. On-time ship has no Delivery benefit type, so the cell either uses **Other** or you add one clear label. If you add ten synonyms for "defect", the waste heatmap cannot split them, because waste types cannot be added. The heatmap uses the locked list.
 
-Add a type only when people are already mis-coding records. If Delivery results are being forced into **Other**, add a clear label. If you add ten synonyms for "defect", the waste heatmap splits one problem into ten quiet ones.
-
-Changing a label changes the word people see on old records as well as new ones. Prefer adding a precise label over renaming a locked system row's meaning in conversation while the screen still says something else.
+Changing a label on a row you added changes the word people see on old records as well as new ones. A locked system row keeps the label on the screen. Teach the cell that printed word.
 
 [↑ Back to index](#table-of-contents)
 
@@ -175,7 +177,7 @@ Priya is preparing an empty workspace. List the admin records she creates before
 <details>
 <summary>Answer</summary>
 
-Area: Pack Cell B. Team: Packing. User: Maya Chen, role Contributor, temporary password she will change on Profile. Luis as Manager if he is not already a user. Lookups only if a needed label is missing. Then Maya can be chosen as Assigned To.
+Area: Pack Cell B, saved with Create Area. Team: Packing, saved with Create Team. User: Maya Chen, role Contributor, saved with Create User, temporary password she will change on Profile. Luis as Manager when he is not already a user. Add a lookup only for an item type, a category, or a benefit type that the cell is already mis-coding. Then Maya can be chosen as Assigned To.
 
 </details>
 
@@ -194,12 +196,12 @@ It is not. The standard lives in the A3 follow-up, the 5S questions, the KPI, an
 
 </details>
 
-**2.** Who can add a benefit type?
+**2.** Who can add a benefit type, and which lookup lists stay locked?
 
 <details>
 <summary>Answer</summary>
 
-An admin, under Lookups, unless the row they need is already in the list.
+An admin, under Lookups, can add a benefit type, an item type, or a category. Priorities, impacts, likelihoods, and waste types stay locked.
 
 </details>
 

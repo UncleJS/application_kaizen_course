@@ -81,7 +81,7 @@ On **New Item**, the form is **Item details**.
 
 | Field | Required | Pack Cell B example |
 |---|---|---|
-| Title | Yes | Pack Cell B late shipments |
+| Title | Yes, at least 3 characters | Pack Cell B late shipments |
 | Description | No, and you should still fill it | On-time ship 86% vs target 98%. 7 in 100 parcels repacked for a wrong insert or a damaged label. Friday volume about double mid-week. |
 | Type | Yes | Problem / Defect |
 | Category | No | Delivery |
@@ -92,7 +92,7 @@ On **New Item**, the form is **Item details**.
 | Due date | No | The date Luis wants a verified result |
 | Assigned To | Yes | Luis Ortega, because he can clear the path; Maya stays owner of the actions she will perform |
 
-Save with **Create**. The list then shows the item. Open it to see the description, any benefits, and the history.
+Save with **Create item**. A title shorter than 3 characters is rejected. The list then shows the item. Open it to see the description, any benefits, and the history.
 
 The description is where you put the place. The item form does not ask for an area or a team. Areas and teams show up on kaizen events, KPIs, value-stream maps, and audit templates. Name Pack Cell B in the title and the description so filters and people can find it.
 
@@ -149,6 +149,8 @@ These three fields are how the list can be sorted when the cell has more items t
 | Likelihood | Rare, Unlikely, Possible, Likely, Almost Certain |
 
 Priority is how soon the cell will act. Impact is how bad the gap is. Likelihood is how often it shows up. A Friday miss that happens every week is High, Significant, and Almost Certain. A one-off scuffed carton that still shipped is Low, Minor, and Unlikely.
+
+When both Impact and Likelihood are set, the form shows **Risk score**. The score is the impact's place on its list times the likelihood's place on its list. Both lists run from low to high, starting at 1. Significant is 4th and Almost Certain is 5th, so Pack Cell B's score is 20. The score is a sort key. It does not change the status path.
 
 [↑ Back to index](#table-of-contents)
 

@@ -51,7 +51,7 @@ Open **Work Items → Benefits**. Every benefit belongs to one item. The item pa
 
 ## 2. The benefit form
 
-Create a benefit from **Benefits**, or from the item once you know its reference.
+Create a benefit from **Benefits**, or from the item once you know its reference. Save with **Create benefit**.
 
 | Field | Required | Purpose |
 |---|---|---|
@@ -79,7 +79,7 @@ Built-in benefit types:
 | People / Morale | survey score |
 | Other | whatever you name in the unit |
 
-On-time ship is closest to a delivery result. If Delivery is not in the benefit-type list, use **Other** and set the unit to `% on time`, or ask an admin whether a Delivery type should be added under **Lookups**. Repacks fit **Quality Improvement** with unit `repacks / 100`.
+The built-in list has no Delivery type. On-time ship is **Other**, with the unit `% on time`. An admin can add a benefit type under **Lookups** if the cell wants the word Delivery on the form. Repacks stay **Quality Improvement**, with unit `repacks / 100`.
 
 [↑ Back to index](#table-of-contents)
 

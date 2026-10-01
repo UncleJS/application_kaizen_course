@@ -8,6 +8,8 @@
 
 > A value-stream map shows the path of the parcel, including the waiting. The app's canvas is where Pack Cell B's shared printer becomes a number instead of a complaint.
 
+Before Area shows Pack Cell B on a map, Priya creates that area. The short setup is in [Module 02](02-navigating-the-app.md). [Module 13](13-governance-and-sustain.md) is the full lesson.
+
 ---
 
 ## Learning outcomes
@@ -57,7 +59,7 @@ Just-in-time shows up here as the question "why is this pile here?" A pile of We
 
 ## 2. Create the map
 
-Open **Performance → Value Stream** and create a map.
+Open **Performance → Value Stream** and create a map. Save it with **Create Map**. A name shorter than 3 characters is rejected.
 
 | Field | Required | Example |
 |---|---|---|
@@ -89,7 +91,7 @@ Drag a shape from the palette onto the canvas. The shapes are:
 | Data Box | A note of the numbers for a step |
 | Timeline | A strip for process time versus waiting time |
 
-The palette says to drag onto the canvas and to connect nodes to create edges. New connections are push arrows: material moving because the upstream step pushed it. Select a link and press Delete or Backspace to remove it. Select a node and use **Delete node** in the side panel.
+The palette says to drag onto the canvas and to connect nodes to create edges. A new connection is a **Push Arrow**: material moving because the upstream step pushed it. The app also defines **Pull / Kanban**, **Information Flow**, and **Manual Info Flow**. The canvas does not offer a control to switch a link to those types. Every link you draw is a Push Arrow. Select a link and press Delete or Backspace to remove it. Select a node and use **Delete node** in the side panel.
 
 Click a node to edit:
 
