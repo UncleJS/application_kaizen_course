@@ -6,6 +6,7 @@
 
 > Learn the ideas behind continuous improvement, then use them in the Kaizen app. Each module names the sidebar page, the fields, and the status you should set.
 
+> Also see the companion app: https://github.com/UncleJS/application_kaizen
 ---
 
 ## Table of Contents
