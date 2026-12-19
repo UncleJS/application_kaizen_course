@@ -3,7 +3,7 @@
 ![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
 ![Module](https://img.shields.io/badge/Module-01%20Kaizen%20and%20the%20app-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner-green)
-![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Author](https://img.shields.io/badge/Author-UncleJS-orange)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 > Change for the better is a way of working. The app is where that work stays visible: an owner, a status, and a result you can check.
@@ -19,7 +19,7 @@ By the end of this module you will be able to:
 - Tell daily kaizen, a kaizen event, and kaikaku apart
 - Point each part of that loop at a place in the app
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -50,7 +50,7 @@ A programme has a launch and a budget. Kaizen is quieter. When volume spikes, th
 
 The in-app **TPS Guide** (`/guide`) tells the longer history. This course uses the ideas as soon as they have a screen.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -68,9 +68,9 @@ In the app, queues and delays become waste observations and, later, a value-stre
 
 Jidoka means stop when the work is wrong, and fix the cause before the next parcel repeats it. Opening seven parcels in every hundred to repack them is the cell already detecting a defect. If those parcels are simply redone and forgotten, the detection never becomes a cause.
 
-In the app, that stop is an item of type **Problem / Defect**. The status path will not let you call it finished while it is still a guess. Verification comes after the work, and a benefit records whether the 7-in-100 moved.
+In the app, that stop is an item of type **Problem / Defect**. Once it exists, the status path will not let an edit call it finished while it is still a guess. Verification comes after the work, and a benefit records whether the 7-in-100 moved.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -87,9 +87,9 @@ PDCA is the engine: Plan, Do, Check, Act.
 
 Pack Cell B's plan starts as a sentence: on-time ship is 86% against a target of 98%, and 7 in 100 parcels are repacked. The do is a short list of actions with Maya or Luis as owner. The check is a benefit in "percent of parcels repacked" and a KPI for on-time ship. The act is closing the item only after the benefit is verified, and writing the new pack sequence where the cell can see it.
 
-If the check fails, the item goes back to **In Progress**. That return is part of the loop, and the item history keeps both attempts.
+If the check fails, the item goes back to **In Progress**. That return is part of the loop. The item's History card records both status changes, with their times, the person who saved each one, and the reason if one was typed.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -103,7 +103,7 @@ If the check fails, the item goes back to **In Progress**. That return is part o
 
 Moving the label printer closer to the bench is daily kaizen. Spending three days on why Friday always breaks is an event. Rebuilding the cell so each packer has a printer and a levelled Monday-to-Friday load is kaikaku. All three still end as items with owners. The event and the map are how you group and see them.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -113,7 +113,7 @@ Respect for people means Maya, who packs the parcels, is a source of the fix. Lu
 
 The app enforces a small version of that respect: **Assigned To** is required. A problem with no name is a problem the Friday shift will meet again. When you log Pack Cell B, assign Maya to the observation she can see, and Luis to the decisions only a cell lead can make.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -121,15 +121,15 @@ The app enforces a small version of that respect: **Assigned To** is required. A
 
 The app is built so improvement stays measurable, owned, and traceable.
 
-- Every item gets a reference such as `KZ-2026-0001`.
-- Status changes follow a set path. You cannot jump from **Draft** to **Closed**.
-- Benefits hold a baseline, a target, and an actual.
-- History on the item shows who changed which field.
+- Every item gets a reference such as `KZ-2026-0001`. It shows next to the title on the item page and in the **Ref** column on Items, so you can quote it in a meeting.
+- A new item always starts as **Draft**. After that, status changes follow a set path. You cannot jump from **Draft** to **Closed**.
+- Benefits hold a baseline and an actual, each with the date it was measured, and a target.
+- History on the item shows when it changed, who changed it, and which fields moved, from old value to new. A status change can carry a reason.
 - Archive keeps a record instead of deleting it.
 
 Those rules are the course. The next modules are how you use each screen without breaking them.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -152,7 +152,7 @@ Classify each Northline note as daily kaizen, a kaizen event, or kaikaku. Write 
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -170,7 +170,7 @@ Using 86% on-time and 7 repacks per 100 parcels, write one line for Plan, Do, Ch
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -203,7 +203,7 @@ Closing without a measured result records activity. The benefit is how you know 
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -213,7 +213,7 @@ Closing without a measured result records activity. The benefit is how you know 
 - [Module 04 — Actions](04-actions.md) is the Do step.
 - [Module 06 — Benefits](06-benefits.md) and [Module 07 — KPIs and stats](07-kpis-and-stats.md) are the Check step.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -223,4 +223,4 @@ Closing without a measured result records activity. The benefit is how you know 
 
 ---
 
-&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).
+&copy; 2026 UncleJS &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

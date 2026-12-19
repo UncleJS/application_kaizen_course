@@ -1,7 +1,7 @@
 # License
 
 ![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
-![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Author](https://img.shields.io/badge/Author-UncleJS-orange)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Format](https://img.shields.io/badge/Format-Markdown-informational)
 
@@ -14,11 +14,11 @@
 
 ## Summary
 
-Copyright (c) 2026 UncleJs.
+Copyright (c) 2026 UncleJS.
 
 This course is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). You may share and adapt the material for non-commercial purposes if you give appropriate credit and license adaptations under the same terms. The license text below is the Creative Commons public license, unmodified.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -387,8 +387,8 @@ public licenses.
 
 Creative Commons may be contacted at creativecommons.org.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
-&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).
+&copy; 2026 UncleJS &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).
