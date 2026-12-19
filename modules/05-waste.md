@@ -3,7 +3,7 @@
 ![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
 ![Module](https://img.shields.io/badge/Module-05%20Waste-blue)
 ![Level](https://img.shields.io/badge/Level-Intermediate-yellow)
-![Author](https://img.shields.io/badge/Author-UncleJs-orange)
+![Author](https://img.shields.io/badge/Author-UncleJS-orange)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 
 > Waste is anything the customer does not need you to do. The app asks you to name which kind you saw, and whether the driver is unevenness or overburden.
@@ -19,7 +19,7 @@ By the end of this module you will be able to:
 - Log a waste observation and link it to an item
 - Choose the type that matches the cause, not only the pile you can see
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -31,6 +31,7 @@ By the end of this module you will be able to:
 - [3. Overburden and unevenness](#3-overburden-and-unevenness)
 - [4. Log an observation](#4-log-an-observation)
 - [5. What you do with the list](#5-what-you-do-with-the-list)
+  - [Reading the Waste Identification list](#reading-the-waste-identification-list)
 - [Exercises](#exercises)
   - [Exercise 5.1 — Label the sighting](#exercise-51--label-the-sighting)
   - [Exercise 5.2 — Write the observation](#exercise-52--write-the-observation)
@@ -47,7 +48,7 @@ Muda is often the thing you see. Muri and mura are often why it came back. Pack 
 
 When you log a sighting, ask which M you are actually recording. The waste type list shows the three-M tag next to the label, for example `Waiting (muda)` or `Overburden (Muri) (muri)`.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -66,9 +67,9 @@ The app's muda types are:
 | Motion | Reaching across the bench for tape, then back for the scanner |
 | Over-processing | A second quality check that repeats a check the printer could enforce |
 
-A memory line some teams use is DOWNTIME: defects, overproduction, waiting, non-utilised talent, transport, inventory, motion, over-processing. The app's labels are the names you must pick. Use those words in the description too, so a search finds them.
+A memory line some teams use is DOWNTIME: defects, overproduction, waiting, non-utilised talent, transport, inventory, motion, over-processing. The app's labels are the names you must pick. Use those words in the description too, so a search finds them. The waste type list is fixed: under **Admin → Lookups** it is read-only, so even Priya cannot add or rename a type.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -81,13 +82,13 @@ A memory line some teams use is DOWNTIME: defects, overproduction, waiting, non-
 
 If you remove the defect (muda) and leave the Friday peak (mura), the printer queue (muri) rebuilds the defect. Log the unevenness as its own observation when you have seen the weekly pattern, and link both observations to the same item. The item is the problem. The observations are the evidence.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## 4. Log an observation
 
-Open **Analysis → Waste**, then create an observation. The card is **Observation details**.
+Open **Analysis → Waste**. The page is titled **Waste Identification**. Press **Log Waste** to open the form **Log Waste Observation**. The card is **Observation details**.
 
 | Field | Required | What to enter |
 |---|---|---|
@@ -96,9 +97,10 @@ Open **Analysis → Waste**, then create an observation. The card is **Observati
 | Status | Yes | Draft while you are still writing. The status list is the item status list |
 | Observed Date | No | When you stood at the bench. Set it. A blank "now" is easy to misread later |
 | Assigned To | Yes | The person who will turn this into action. Maya for a bench sighting she will tally. Luis if the next step is a roster or a machine decision |
-| Linked Item | No | Link **Pack Cell B late shipments** once that item exists |
+| Area | No | **Pack Cell B**. The list holds the areas an admin created. Leave it on **No area** only if the sighting has no single place |
+| Linked Item | No | Link **Pack Cell B late shipments** once that item exists. The list shows the reference and the title, such as `#KZ-2026-0001 Pack Cell B late shipments` |
 
-There is no Area field on this form. Put the place in the description: "Pack Cell B, shared label printer, Friday 15:40, six parcels waiting."
+Pick the area, and still name the exact spot in the description: "Pack Cell B, shared label printer, Friday 15:40, six parcels waiting." The area groups the observation with the cell. The description says which bench and which machine.
 
 The status dropdown is the item status list. The app will accept a jump, including from Draft straight to Closed. Use **Draft** while you are still writing, then **Submitted** once Luis has seen it. On a waste observation the status is a label.
 
@@ -108,7 +110,7 @@ The description placeholder in the app asks for what, where, and estimated impac
 
 > Friday 15:40 at the shared label printer in Pack Cell B. Six parcels waited while one printer served two packers. Two labels creased in the rush and those parcels were repacked.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -123,7 +125,19 @@ A list of observations is a catalogue, not a fix. The path is:
 
 If the same waiting observation appears every Friday, you have a pattern. That pattern is a candidate for a kaizen event (Module 12) and for a value-stream node whose lead time is mostly queue (Module 11).
 
-[↑ Back to index](#table-of-contents)
+### Reading the Waste Identification list
+
+The list has six columns: **Observation**, **Type**, **Category**, **Status**, **Area**, and **Observed**. Click a heading to sort the whole list by it.
+
+| Column | What it shows |
+|---|---|
+| Category | The three-M tag of the type: MUDA, MURI, or MURA |
+| Status | The observation's status, such as Draft or Submitted |
+| Area | The area picked on the form, or "—" when none was |
+
+Sort by **Area** to group Pack Cell B's sightings together. To find one machine, search the descriptions: type "printer" in **Search observations…** to find every printer sighting. That is why the exact spot still goes in the description.
+
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -150,7 +164,7 @@ Give the waste type, and the three M, for each note.
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -169,7 +183,7 @@ Draft the description you would save for the shared printer. Name the waste type
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -189,7 +203,7 @@ The waste you see is often produced by overburden or unevenness. Removing the de
 <details>
 <summary>Answer</summary>
 
-In the description. The observation form has no Area field.
+Pick the cell in **Area**, such as Pack Cell B, and name the exact bench or machine in the description. The list can sort by area, and search reads the description.
 
 </details>
 
@@ -202,7 +216,7 @@ It is on Stats. It shows which waste types dominate, so the cell can see a patte
 
 </details>
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -212,7 +226,7 @@ It is on Stats. It shows which waste types dominate, so the cell can see a patte
 - [Module 07 — KPIs and stats](07-kpis-and-stats.md) holds the heatmap.
 - [Module 11 — Value stream](11-value-stream.md) turns waiting into a lead time on a map.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -224,4 +238,4 @@ It is on Stats. It shows which waste types dominate, so the cell can see a patte
 
 ---
 
-&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).
+&copy; 2026 UncleJS &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](../LICENSE.md)).

@@ -1,11 +1,8 @@
 # Kaizen: From First Login to a Working Improvement System
 
-![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
-![Modules](https://img.shields.io/badge/Modules-14-blue)
-![Level](https://img.shields.io/badge/Level-Beginner%20to%20Expert-green)
-![Author](https://img.shields.io/badge/Author-UncleJs-orange)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Format](https://img.shields.io/badge/Format-Markdown-informational)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE.md)
+[![Modules](https://img.shields.io/badge/Modules-14-blue)](#course-structure)
+[![Level](https://img.shields.io/badge/Level-Beginner%20to%20Expert-green)](#course-structure)
 
 > Learn the ideas behind continuous improvement, then use them in the Kaizen app. Each module names the sidebar page, the fields, and the status you should set.
 
@@ -45,7 +42,7 @@ You will move one real problem through the app:
 5. Check the benefit and the KPI.
 6. Leave a standard someone else can keep.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -59,9 +56,9 @@ You will move one real problem through the app:
 | An admin setting up a workspace | Module 02, then Module 13 |
 | Someone closing a full improvement cycle | Module 14, using the earlier modules as the checklist |
 
-A viewer can read every record. Creating and updating records needs a contributor role or higher. Archiving needs a manager or higher. Users, areas, teams, and lookups need an admin.
+A viewer can read every record. Creating and updating records needs a contributor role or higher. Users, areas, teams, and lookups need an admin. Who may archive depends on the record. [Module 13](modules/13-governance-and-sustain.md#who-can-archive-what) has the table.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -73,7 +70,7 @@ A viewer can read every record. Creating and updating records needs a contributo
 4. Use the glossary when a word is new.
 5. On a second pass, use the modules as a desk reference. The index on each page jumps to a section. The link at the end of each section returns you to that index.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -85,7 +82,7 @@ A fresh install does not contain Northline, Pack Cell B, Maya, Luis, or Priya. A
 
 Use the workspace you were given. The case still uses the Pack Cell B titles when that workspace is not named Northline.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -107,7 +104,7 @@ When an exercise says "log this", use these facts. Start every title with **Pack
 
 The worked path is the Friday printer queue. Monday's peak and the shared tape machine stay in the case as extra facts, for a second observation when an exercise asks for one.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -122,7 +119,7 @@ The worked path is the Friday printer queue. Monday's peak and the shared tape m
 | 03 | [Improvement items](modules/03-improvement-items.md) | Create an item and move it through the allowed statuses |
 | 04 | [Actions](modules/04-actions.md) | Turn an item into owned tasks and clear overdue work |
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -135,7 +132,7 @@ The worked path is the Friday printer queue. Monday's peak and the shared tape m
 | 07 | [KPIs and stats](modules/07-kpis-and-stats.md) | Define a KPI, enter values, and read Dashboard and Stats |
 | 08 | [5S audits](modules/08-five-s-audits.md) | Build a checklist, score a run, and open an item from a weak score |
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -147,7 +144,7 @@ The worked path is the Friday printer queue. Monday's peak and the shared tape m
 | 10 | [A3 reports](modules/10-a3-reports.md) | Fill an A3, link it to an item, and print it |
 | 11 | [Value stream](modules/11-value-stream.md) | Map current state and mark the delay with a kaizen burst |
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -159,7 +156,7 @@ The worked path is the Friday printer queue. Monday's peak and the shared tape m
 | 13 | [Governance and sustain](modules/13-governance-and-sustain.md) | Set up areas, teams, users, and lookups, and keep the new standard |
 | 14 | [Capstone](modules/14-capstone.md) | Run Pack Cell B from observation to a verified benefit and a closed item |
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -167,7 +164,7 @@ The worked path is the Friday printer queue. Monday's peak and the shared tape m
 
 Short definitions, each pointing at the module that teaches the term, are in [GLOSSARY.md](GLOSSARY.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -175,17 +172,17 @@ Short definitions, each pointing at the module that teaches the term, are in [GL
 
 This page has its table of contents at the top. On a module page the table of contents comes after the learning outcomes. At the end of each section there is a link back to that index. Module pages also link to the previous module, the next module, and this course home.
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## App this course matches
 
-Screen names, fields, and status rules were checked against the Kaizen app on 1 Oct 2026. Where a screen counts or saves something in a surprising way, the module says what that screen does.
+Screen names, fields, and status rules were checked against application_kaizen @ 5fa423f on 2026-12-19. Where a screen counts or saves something in a way a learner might not expect, the module says what that screen does.
 
 Later edits are listed in [CHANGELOG.md](CHANGELOG.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -195,8 +192,8 @@ This course is licensed under Creative Commons Attribution-NonCommercial-ShareAl
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
-&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).
+&copy; 2026 UncleJS &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).

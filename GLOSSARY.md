@@ -1,10 +1,7 @@
 # Glossary
 
-![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)
-![Glossary](https://img.shields.io/badge/Glossary-Course%20terms-blue)
-![Author](https://img.shields.io/badge/Author-UncleJs-orange)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Format](https://img.shields.io/badge/Format-Markdown-informational)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE.md)
+[![Glossary](https://img.shields.io/badge/Glossary-Course%20terms-blue)](#table-of-contents)
 
 Short definitions for the words used in this course. Follow the module link when you want the working steps.
 
@@ -42,13 +39,13 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Admin.** A workspace role that can manage users, areas, teams, and lookups. See [Module 02](modules/02-navigating-the-app.md) and [Module 13](modules/13-governance-and-sustain.md).
 
-**Andon.** A signal that something is abnormal and should be looked at now. On the dashboard, an overdue action is that signal for improvement work. See [Module 04](modules/04-actions.md).
+**Andon.** A signal that something is abnormal and should be looked at now. On the dashboard, an overdue action is that signal for improvement work. An action is overdue when its due date has passed and it is neither Complete nor Cancelled. See [Module 04](modules/04-actions.md).
 
 **Archive.** The way a record is retired. The row stays, with an archived time, and can no longer be edited. See [Module 03](modules/03-improvement-items.md) and [Module 13](modules/13-governance-and-sustain.md).
 
-**Assigned to.** The person accountable for the record. Required on items, actions, and most other creates. See [Module 03](modules/03-improvement-items.md).
+**Assigned to.** The person accountable for the record. Required on items, actions, and most other creates. The list offers only active members of the workspace. Lists show the assignee's name. On an item, a change of assignee shows in History as **Reassigned**. See [Module 03](modules/03-improvement-items.md) and [Module 04](modules/04-actions.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -56,9 +53,9 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Baseline.** The measured starting point, before the change. Used on benefits and KPIs. See [Module 06](modules/06-benefits.md).
 
-**Benefit.** The measured result of an item: type, unit, baseline, target, and actual, later marked verified. See [Module 06](modules/06-benefits.md).
+**Benefit.** The measured result of an item: type, unit, and numeric baseline, target, and actual, with the date each of baseline and actual was measured, later marked verified. See [Module 06](modules/06-benefits.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -72,7 +69,7 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Cycle time.** The time to do one step, entered on a value-stream node. See [Module 11](modules/11-value-stream.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -82,9 +79,9 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Dashboard.** The Overview page for your open items, overdue actions, items by status, and kaizen events that have not been archived. See [Module 02](modules/02-navigating-the-app.md) and [Module 07](modules/07-kpis-and-stats.md).
 
-**Draft.** The first status for an item, an RCA, or an A3. The record exists and is still being written. See [Module 03](modules/03-improvement-items.md).
+**Draft.** The first status for an item, an RCA, or an A3. A new item or RCA always starts as Draft. A new A3 starts as Draft or In Review. The record exists and is still being written. See [Module 03](modules/03-improvement-items.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -96,7 +93,7 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Future state.** The way the value stream should run after the changes. A second map in the app, with map state **Future State**. See [Module 11](modules/11-value-stream.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -104,23 +101,25 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Gemba.** The place the work happens. Go there before you fill in the current state. See [Module 01](modules/01-kaizen-and-the-app.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## H
 
-**History.** The change list on an item: who changed what, and when. See [Module 03](modules/03-improvement-items.md) and [Module 13](modules/13-governance-and-sustain.md).
+**History.** The change list on an item, with the columns When, Action, By, and Change. Action is a plain word such as **Created**, **Updated**, **Status changed**, **Reassigned**, or **Archived**. By names the person. Change lists the fields that changed, from old to new, and any **Reason / note** typed with a status change. Actions and the other records have no History card. See [Module 03](modules/03-improvement-items.md) and [Module 13](modules/13-governance-and-sustain.md).
 
-[↑ Back to index](#table-of-contents)
+**Hoshin kanri.** Policy deployment: the company's few goals are passed down and argued back until each team's measures support them. The app has no link from one KPI to a parent KPI. Name the goal a KPI serves in its description. In the in-app TPS Guide: Section 9, KPIs and Measurement for Lean. See [Module 07](modules/07-kpis-and-stats.md).
+
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## I
 
-**Item.** The unit of improvement work: an idea, a problem, an incident, or a related type. It receives a reference such as `KZ-2026-0001`. See [Module 03](modules/03-improvement-items.md).
+**Item.** The unit of improvement work: an idea, a problem, an incident, or a related type. It has a reference such as `KZ-2026-0001`, shown before the title on the item page and in the Items list's **Ref** column. See [Module 03](modules/03-improvement-items.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -130,7 +129,7 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Just-in-time.** Do the work when it is needed, in the quantity needed, so queues and early batches show up as problems. See [Module 01](modules/01-kaizen-and-the-app.md) and [Module 11](modules/11-value-stream.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -140,13 +139,13 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Kaizen.** Change for the better, practised as everyday work. See [Module 01](modules/01-kaizen-and-the-app.md).
 
-**Kaizen burst.** A starburst on a value-stream map that marks the delay you will turn into an item. The canvas does not create the item for you. See [Module 11](modules/11-value-stream.md).
+**Kaizen burst.** A starburst on a value-stream map that marks the delay you will turn into an item. The canvas does not create or link the item for you. Label the burst with the item's reference. See [Module 11](modules/11-value-stream.md).
 
 **Kaizen event.** A short, focused burst with dates, an owner, an area, a team, and linked items. See [Module 12](modules/12-kaizen-events.md).
 
 **KPI.** A named measure with a unit, a direction (higher is better or lower is better), a baseline, a target, and dated entries. See [Module 07](modules/07-kpis-and-stats.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -156,13 +155,13 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Lookup.** A shared list the forms use: item types, categories, priorities, impacts, likelihoods, benefit types, and waste types. Admins can add item types, categories, and benefit types. Priorities, impacts, likelihoods, and waste types stay locked. See [Module 13](modules/13-governance-and-sustain.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## M
 
-**Manager.** A role that can do contributor work and archive records. See [Module 02](modules/02-navigating-the-app.md).
+**Manager.** A role that can do contributor work, archive records, verify benefits, and set a root-cause record or an A3 to Approved or Closed. See [Module 02](modules/02-navigating-the-app.md).
 
 **Muda.** Waste: activity that uses time or material and does not add what the customer needs. The app lists eight types. See [Module 05](modules/05-waste.md).
 
@@ -170,15 +169,15 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Muri.** Overburden: people or equipment pushed past a steady pace. See [Module 05](modules/05-waste.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## O
 
-**Open.** The benefit badge before someone presses Verify. After that the badge reads Verified. See [Module 06](modules/06-benefits.md).
+**Open.** Two meanings. On a benefit, the badge before someone presses Verify; after that the badge reads Verified. See [Module 06](modules/06-benefits.md). On Dashboard, an item counts as open until it is **Closed**, so Draft, Rejected, On Hold, and Verified items are all in the open counts. A Rejected item leaves the count when someone moves it to Closed. See [Module 02](modules/02-navigating-the-app.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -186,23 +185,29 @@ Short definitions for the words used in this course. Follow the module link when
 
 **PDCA.** Plan, Do, Check, Act. The loop behind items, actions, benefits, and the A3. See [Module 01](modules/01-kaizen-and-the-app.md).
 
+**Poka-yoke.** Mistake-proofing: design the step so the error cannot happen, or is caught before the next step. The app has no poka-yoke field. Write the device into the countermeasure and the action. In the in-app TPS Guide: Section 2, The Two Pillars: Just-In-Time and Jidoka. See [Module 01](modules/01-kaizen-and-the-app.md) and [Module 10](modules/10-a3-reports.md).
+
 **Problem statement.** A factual sentence: what happened, where, and the size of the gap. Required on a root-cause record. See [Module 09](modules/09-root-cause.md).
 
-[↑ Back to index](#table-of-contents)
+**Pull.** Work starts only when the next step or the customer asks for it, instead of being pushed ahead to a forecast. The opposite is the Wednesday pile packed "to get ahead". The app has no pull or kanban screen. In the in-app TPS Guide: Section 2, The Two Pillars: Just-In-Time and Jidoka. See [Module 01](modules/01-kaizen-and-the-app.md) and [Module 11](modules/11-value-stream.md).
+
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## R
 
-**Reference number.** The item id the app assigns, in the form `KZ-YYYY-NNNN`, unique inside the workspace. See [Module 03](modules/03-improvement-items.md).
+**Reason / note.** An optional box that appears on an item's or an action's edit form when you change the status. On an item, the text shows in History as **Note:** under the status change. On an action it is kept in the audit log, which the action page does not show. See [Module 03](modules/03-improvement-items.md) and [Module 04](modules/04-actions.md).
+
+**Reference number.** The number the app gives each item, in the form `KZ-YYYY-NNNN`, unique inside the workspace. The item page shows it before the title, and the Items list has a **Ref** column. The item pickers on Root Cause, A3, Waste, and Action forms show it before the title. The Items search matches titles, not references. See [Module 03](modules/03-improvement-items.md).
 
 **Respect for people.** The people who do the work are the ones who should see the problem and help fix it. See [Module 01](modules/01-kaizen-and-the-app.md).
 
 **Risk score.** Impact's place on its list times likelihood's place on its list, shown on an item when both are set. Both lists start at 1. See [Module 03](modules/03-improvement-items.md).
 
-**Root cause.** The cause that, once removed, stops the problem returning. Marked on a fishbone factor or reached by the fifth why. See [Module 09](modules/09-root-cause.md).
+**Root cause.** The cause that, once removed, stops the problem returning. Marked on a fishbone factor, or reached at the end of the five-whys chain, whichever why that turns out to be. See [Module 09](modules/09-root-cause.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -214,17 +219,19 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Super admin.** A role that can create and manage workspaces (tenants). See [Module 13](modules/13-governance-and-sustain.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## T
 
+**Takt time.** Available working time divided by customer demand: the pace at which one parcel must be finished to meet the day's orders. The app has no takt field. Work it out by hand and compare it with the cycle times on the value-stream map. In the in-app TPS Guide: Section 2, The Two Pillars: Just-In-Time and Jidoka, and Section 5, Value Stream Mapping. See [Module 11](modules/11-value-stream.md).
+
 **Tenant.** A workspace. You choose it on the sign-in page. Records in one workspace stay in that workspace. See [Module 02](modules/02-navigating-the-app.md).
 
 **TPS Guide.** The longer Toyota Production System reading inside the app, at `/guide`. This course is the working path through the screens. See [Module 01](modules/01-kaizen-and-the-app.md) and [Module 02](modules/02-navigating-the-app.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -234,17 +241,17 @@ Short definitions for the words used in this course. Follow the module link when
 
 **Viewer.** A read-only role. See [Module 02](modules/02-navigating-the-app.md).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
 ## W
 
-**Waste observation.** A sighting of muda, muri, or mura, with a type, a description, an owner, and an optional link to an item. See [Module 05](modules/05-waste.md).
+**Waste observation.** A sighting of muda, muri, or mura, with a type, a description, a status, an owner, an optional area, and an optional link to an item. See [Module 05](modules/05-waste.md).
 
 **Workspace.** The name of the tenant on the sign-in form. See [Tenant](#t).
 
-[↑ Back to index](#table-of-contents)
+[↑ Back to TOC](#table-of-contents)
 
 ---
 
@@ -252,4 +259,4 @@ Short definitions for the words used in this course. Follow the module link when
 
 ---
 
-&copy; 2026 UncleJs &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).
+&copy; 2026 UncleJS &mdash; Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ([LICENSE.md](LICENSE.md)).
